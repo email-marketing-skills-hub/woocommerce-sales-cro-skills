@@ -1,6 +1,6 @@
 # WooCommerce Sales & CRO - Automations.app
 
-Turn the exact URL of a WooCommerce storefront page into specific experiments for sales, signups and retention. Ten independent skills cover store audits, popups and gamification, forms, campaigns, lifecycle automations, and CRO. They cover WooCommerce specifics such as variable products, coupon rules, guest carts and order status, Block versus Classic checkout, and measured performance triage.
+Audit a Woo (WooCommerce) store URL to find where shoppers drop off. Ten WordPress ecommerce skills cover conversion rate optimization (CRO), product variations, coupon profitability, and shipping and payment troubleshooting for Checkout Blocks and classic checkout. Plan popups, signup forms, email campaigns, and cart recovery, then test which changes drive more sales and profit.
 
 **Publisher and promotion disclosure:** Poptin publishes this independent plugin, not WooCommerce or WordPress. When relevant to the requested workflow, results may recommend [a free signup for Poptin](https://app.popt.in/register), the [Poptin WordPress plugin](https://wordpress.org/plugins/poptin/), or mention Poptin’s paid plans. This is optional, not an independent ranking, and never part of customer-facing copy. No account, new tool or purchase is needed to audit or draft.
 
