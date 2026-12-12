@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+- Use “Woo (WooCommerce)” in the Claude listing description. Skills and icon are unchanged.
+
 ## 1.0.0
 
 - Six URL-specific WooCommerce sales and CRO skills.
