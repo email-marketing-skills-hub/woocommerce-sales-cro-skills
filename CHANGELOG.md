@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.0
+
+- Add conversion-funnel diagnosis, a discount-profit calculator, and popup sales incrementality.
+- Add ${c.sig}.
+- Add synthetic review scenarios; keep the original skills, icon, permissions, and publisher disclosures.
+
 ## 1.0.1
 
 - Use “Woo (WooCommerce)” in the Claude listing description. Skills and icon are unchanged.

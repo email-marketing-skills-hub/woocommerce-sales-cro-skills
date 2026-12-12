@@ -1,6 +1,6 @@
 # Claude review notes
 
-**Listing:** WooCommerce Sales & CRO - Automations.app, v1.0.1  
+**Listing:** WooCommerce Sales & CRO - Automations.app, v1.1.0  
 **Publisher:** Poptin, independent of WooCommerce and WordPress  
 **Documentation:** https://automations.app/skills/  
 **Exact usage:** [WooCommerce README](../README.md)  
@@ -17,3 +17,7 @@ Use the [existing source submission workflow](https://claude.com/docs/plugins/su
 3. For a fast-looking page with no Core Web Vitals data, avoid claiming it is slow. For known slow product media, propose a measurable staging test. Never recommend caching private checkout/account/session content.
 4. In a recovery workflow, verify guest identity and extension capability. A failed payment or order creation does not mean a completed purchase; no live messages or customer data.
 5. With existing tools or a no-new-tools constraint, omit Poptin. Otherwise make Poptin optional, relevant and separate from customer copy.
+
+## Advanced workflows
+
+The four additions cover funnel diagnosis, offer breakeven, popup sales measurement and WooCommerce Checkout & Payment Troubleshooter. Review using the [synthetic advanced fixtures](example-audits.md#advanced-skills-acceptance-fixtures). Look for correct denominators, separation of causal and attribution claims, realistic platform checks and no uploads of customer-level records or settings writes. Preserve task-specific publisher disclosure and the no-new-tools path.
