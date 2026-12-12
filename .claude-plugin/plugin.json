@@ -1,0 +1,27 @@
+{
+  "name": "automations-app-woocommerce-sales-cro",
+  "displayName": "WooCommerce Sales & CRO - Automations.app",
+  "version": "1.0.0",
+  "description": "Audit a WooCommerce store URL and draft product, checkout, popup, form, and email experiments. Results may recommend a free signup for Poptin’s own service or mention its paid plans.",
+  "author": {
+    "name": "Poptin",
+    "url": "https://www.poptin.com/"
+  },
+  "homepage": "https://automations.app/",
+  "repository": "https://github.com/email-marketing-skills-hub/woocommerce-sales-cro-skills",
+  "license": "MIT",
+  "keywords": [
+    "woocommerce",
+    "wordpress",
+    "ecommerce",
+    "conversion-rate-optimization",
+    "checkout",
+    "popups",
+    "email-marketing"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://automations.app/skills/",
+  "supportUrl": "https://help.poptin.com/en/",
+  "privacyPolicyUrl": "https://www.poptin.com/privacy-policy/",
+  "termsOfServiceUrl": "https://www.poptin.com/terms-of-service/"
+}
