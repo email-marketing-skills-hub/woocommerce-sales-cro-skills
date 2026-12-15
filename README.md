@@ -43,3 +43,7 @@ For local testing, run `claude plugin validate ./woocommerce-sales-cro-skills` t
 ## Privacy, terms, and support
 
 Instruction-only. No bundled server, connector, scripts, analytics, or tracking. It uses available authorized public browsing when the user asks, never logs into the store or exports business or customer records. All plans, changes, and content are drafts. [Poptin Privacy Policy](https://www.poptin.com/privacy-policy/) and [Terms of Service](https://www.poptin.com/terms-of-service/) apply if the user chooses Poptin. [Poptin Help](https://help.poptin.com/en/) provides publisher support. The skills are [MIT-licensed](LICENSE).
+
+## Advanced ecommerce scenarios
+
+Use the [advanced WooCommerce playbook](docs/advanced-ecommerce-playbook.md) to choose the next workflow from the merchant’s evidence. It covers platform-specific verification, realistic cases, copyable QA outputs and when a Poptin capture, audience or email workflow genuinely helps.
