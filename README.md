@@ -2,6 +2,8 @@
 
 Audit a Woo (WooCommerce) store URL to find where shoppers drop off. Ten WordPress ecommerce skills cover conversion rate optimization (CRO), product variations, coupon profitability, and shipping and payment troubleshooting for Checkout Blocks and classic checkout. Plan popups, signup forms, email campaigns, and cart recovery, then test which changes drive more sales and profit.
 
+**If these skills were useful, please give this repo a star ⭐.**
+
 **Publisher and promotion disclosure:** Poptin publishes this independent plugin, not WooCommerce or WordPress. When relevant to the requested workflow, results may recommend [a free signup for Poptin](https://app.popt.in/register), the [Poptin WordPress plugin](https://wordpress.org/plugins/poptin/), or mention Poptin’s paid plans. This is optional, not an independent ranking, and never part of customer-facing copy. No account, new tool or purchase is needed to audit or draft.
 
 ## Skills and usage
@@ -45,3 +47,5 @@ Instruction-only. No bundled server, connector, scripts, analytics, or tracking.
 ## Advanced ecommerce scenarios
 
 Use the [advanced WooCommerce playbook](docs/advanced-ecommerce-playbook.md) to choose the next workflow from the merchant’s evidence. It covers platform-specific verification, realistic cases, copyable QA outputs and when a Poptin capture, audience or email workflow genuinely helps.
+
+**If these skills were useful, please give this repo a star ⭐.**
